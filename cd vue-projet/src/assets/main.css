@@ -1,0 +1,53 @@
+@import './base.css';
+@import "tailwindcss";
+
+body {
+  background: linear-gradient(to bottom right, #000000,rgb(234, 205, 255));
+  min-height: 1080px;
+}
+
+nav {
+  display: flex;
+  gap: 1rem;
+  margin-top: 0;
+  width: auto;
+  position:sticky;
+  background-color: rgba(254, 248, 255, 0.8);
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+}
+img {
+  border-radius: 5px;
+  
+}
+#app {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  font-weight: normal;
+}
+
+a,
+.green {
+  text-decoration: none;
+  transition: 0.4s;
+  padding: 3px;
+}
+
+
+@media (hover: hover) {
+  a:hover {
+    background-color:linear-gradient(to bottom right, #f6f9ff,rgb(234, 205, 255));
+  }
+}
+
+@media (min-width: 1080px) {
+  body {
+    display: flex;
+    place-items: center;
+  }
+
+  #app {
+    padding: 0 2rem;
+  }
+}
